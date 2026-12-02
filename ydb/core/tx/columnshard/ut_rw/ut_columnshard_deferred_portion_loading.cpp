@@ -1,4 +1,5 @@
 #include <ydb/core/base/counters.h>
+#include <ydb/core/base/tablet.h>
 #include <ydb/core/sys_view/common/registry.h>
 #include <ydb/core/testlib/actors/block_events.h>
 #include <ydb/core/tx/columnshard/columnshard_impl.h>
